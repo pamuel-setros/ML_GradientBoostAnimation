@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Boosting Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
+        #controls { margin-top: 20px; }
+        label { margin-right: 10px; }
+        canvas { background: #fff; border: 1px solid #ccc; display: block; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <h2>Gradient Boosting Demo</h2>
+    <canvas id="gb-canvas" width="700" height="400"></canvas>
+    <div id="controls">
+        <label for="num-trees">Number of Trees:</label>
+    <input type="range" id="num-trees" min="1" max="100" value="1">
+        <span id="num-trees-value">1</span>
+        <label for="learning-rate" style="margin-left:30px;">Learning Rate:</label>
+        <select id="learning-rate">
+            <option value="0.01">0.01</option>
+            <option value="0.05">0.05</option>
+            <option value="0.1">0.1</option>
+            <option value="0.2">0.2</option>
+            <option value="0.3">0.3</option>
+            <option value="0.5">0.5</option>
+            <option value="1">1</option>
+        </select>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
